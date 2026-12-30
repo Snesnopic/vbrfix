@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(vbrfix VERSION 0.34 LANGUAGES CXX)
+project(vbrfix VERSION 0.35.0 LANGUAGES CXX)
 
 if(MSVC)
     # force static msvc runtime linkage (/mt for release, /mtd for debug)
