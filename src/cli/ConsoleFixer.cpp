@@ -77,6 +77,12 @@ bool ConsoleFixer::Run( )
 		return true;
 	}
 
+	if (m_Args.size() < 2)
+	{
+		print_usage();
+		return true;
+	}
+
 	FixerSettings settings;
 	VbrFixer fixer(*this, settings);
 	if ((cmdReader.GetParameterList().size() == 2) &&
